@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Source Sans Pro', sans-serif;
+    background-color: #faf8f5;
+    color: #2d5016;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Crimson Pro', serif;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-card border border-primary-100/50;
+  }
+  
+  .card-hover {
+    @apply card hover:shadow-medium hover:-translate-y-1 transition-all duration-300 cursor-pointer;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-800 text-white px-6 py-3 rounded-lg font-medium
+           hover:bg-primary-700 active:bg-primary-900
+           transition-all duration-200 shadow-soft;
+  }
+  
+  .btn-accent {
+    @apply bg-accent-500 text-primary-800 px-6 py-3 rounded-lg font-medium
+           hover:bg-accent-400 active:bg-accent-600
+           transition-all duration-200 shadow-soft;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary-300 text-primary-700 px-6 py-3 rounded-lg font-medium
+           hover:border-primary-500 hover:bg-primary-50
+           transition-all duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border-2 border-primary-200
+           focus:border-primary-500 focus:ring-4 focus:ring-primary-100/50
+           outline-none transition-all duration-200 bg-white;
+  }
+  
+  .step-badge {
+    @apply inline-flex items-center justify-center w-10 h-10 rounded-full
+           text-lg font-bold bg-primary-100 text-primary-700;
+  }
+  
+  .step-active {
+    @apply bg-primary-800 text-white;
+  }
+  
+  .step-complete {
+    @apply bg-accent-500 text-primary-800;
+  }
+  
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-800 to-accent-500 bg-clip-text text-transparent;
+  }
+}
